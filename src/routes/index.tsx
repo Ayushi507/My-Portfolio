@@ -1,4 +1,5 @@
 import { ClientOnly, createFileRoute } from "@tanstack/react-router";
+import { ArrowUpRight, Code2 } from "lucide-react";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { education, experience, profile, projects, skills } from "@/content/resume";
 import { SECTIONS, scrollToSection, type SectionId } from "@/components/studio/sections";
@@ -109,7 +110,7 @@ function Index() {
           <div className="max-w-md"><Kicker n="02">The desk</Kicker><h2 className="font-display text-4xl md:text-5xl">Things I've <em className="text-primary">shipped</em></h2></div>
           <div className="mt-[38vh] grid gap-5 md:grid-cols-3">
             {projects.map((p) => (
-              <article key={p.title} className="pointer-events-auto rounded-3xl border border-border bg-card/85 p-6 shadow-soft backdrop-blur-md transition-transform hover:-translate-y-1">
+              <article key={p.title} className="pointer-events-auto flex flex-col rounded-3xl border border-border bg-card/85 p-6 shadow-soft backdrop-blur-md transition-transform hover:-translate-y-1">
                 <h3 className="font-display text-3xl">{p.title}</h3>
                 <p className="text-sm text-primary">{p.tagline}</p>
                 <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
@@ -117,6 +118,14 @@ function Index() {
                 </ul>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   {p.stack.map((s) => <span key={s} className="rounded-full bg-secondary px-2.5 py-1 font-mono text-[11px] text-secondary-foreground">{s}</span>)}
+                </div>
+                <div className="mt-auto grid grid-cols-2 gap-2 pt-5 text-sm">
+                  <a href={p.live} target="_blank" rel="noreferrer" aria-label={`${p.title} live demo`} className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-primary px-3 py-2 font-medium text-primary-foreground transition-opacity hover:opacity-90">
+                    Live Demo <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+                  <a href={p.github} target="_blank" rel="noreferrer" aria-label={`${p.title} GitHub repository`} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-border px-3 py-2 font-medium transition-colors hover:bg-secondary">
+                    <Code2 className="h-3.5 w-3.5" /> GitHub
+                  </a>
                 </div>
               </article>
             ))}

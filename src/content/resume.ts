@@ -27,6 +27,8 @@ export const projects = [
     tagline: "AI Career Platform & StridePilot Extension",
     stack: ["Next.js 16", "React 19", "Chrome MV3", "Gemini API"],
     role: "Co-Developer & Lead Frontend Architect",
+    live: "https://astrework.app/",
+    github: "https://github.com/Ayushi507/Stride-Career-Engine",
     points: [
       "Client-side ATS match engine and Gemini-powered scoring studio grading live job posts in under a second.",
       "StridePilot: isolated Shadow-DOM HUD with HMAC-SHA256 auth that autofills Greenhouse, Lever and Ashby forms in ~15 seconds.",
@@ -38,6 +40,8 @@ export const projects = [
     tagline: "Interactive Code Sandbox & AST Visualizer",
     stack: ["React", "Monaco", "FastAPI", "ChromaDB"],
     role: "Builder",
+    live: "https://astra-vision-chi.vercel.app/",
+    github: "https://github.com/Ayushi507/Astra_vision",
     points: [
       "Browser-based code analysis studio pairing Monaco Editor with an interactive dependency-graph canvas.",
       "Streaming FastAPI + Tree-Sitter endpoints highlight syntax nodes and call paths in under 200ms.",
@@ -49,6 +53,8 @@ export const projects = [
     tagline: "Zero-Knowledge Password Vault",
     stack: ["React", "TypeScript", "Web Crypto", "Express"],
     role: "Builder",
+    live: "https://alyra-lock.vercel.app/",
+    github: "https://github.com/Ayushi507/Zero-knowledge-password-manager-",
     points: [
       "Master keys derived strictly in browser memory — raw credentials never hit the server.",
       "AES-GCM 256-bit with 600,000-iteration PBKDF2, keys wiped from state on idle lock.",

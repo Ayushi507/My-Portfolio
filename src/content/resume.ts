@@ -7,7 +7,7 @@ export const profile = {
   phone: "+91-8709852305",
   website: "https://ayushiraj.me",
   github: "https://github.com/Ayushi507",
-  linkedin: "https://linkedin.com/in/ayushi-raj-299a99388",
+  linkedin: "https://www.linkedin.com/in/alrya404/",
   summary:
     "Full-Stack Developer building web applications, browser extensions, and AI tools with React, Next.js, TypeScript, and Python. Co-built Stride, shipping its live resume-scoring studio and the StridePilot Chrome extension for one-click job application autofill. Cares about clean UI, fast page loads, and practical security.",
 };
